@@ -1,0 +1,11 @@
+[
+  {
+    "id": "seedance",
+    "url": "http://wavespeed.ai/landing/zh/seedance",
+    "description": "This page is a Chinese prompt-writing guide for the Seedance video generation model on WaveSpeedAI, covering both image-to-video (I2V) and text-to-video (T2V) prompting. It explains recommended prompt structures (subject/motion/background/camera for I2V; subject/movement/scene/lens/style for T2V), how to specify sequential actions and multiple subjects, and how to describe camera movements and scene cuts. It also emphasizes using adverbs of degree to control motion intensity and notes that negative prompts are not supported. Links are provided to try Seedance and to the Seedance v1 lite I2V 480p API documentation.",
+    "tags": [],
+    "last_fetched": "2026-02-13T16:28:07.316969",
+    "ttl_days": 30,
+    "parent_id": null
+  }
+]

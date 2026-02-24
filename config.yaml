@@ -1,0 +1,51 @@
+# Webpage Retrieval Agent Configuration
+
+llm:
+  # Provider: "openai" (OpenAI-compatible API) or "ollama" (local)
+  provider: "openai"
+
+  # For openai provider: any OpenAI-compatible endpoint
+  # Examples:
+  #   - https://api.openai.com/v1           (OpenAI)
+  #   - https://api.deepseek.com/v1         (DeepSeek)
+  #   - http://localhost:11434/v1           (Ollama OpenAI-compat)
+  base_url: "https://tmo-emmitwang-resource.openai.azure.com/openai/v1"
+
+  # Model name
+  model: "gpt-5.2"
+
+  # API key (reads from env var if prefixed with $)
+  api_key: "$AZURE_OPENAI_API_KEY"
+
+  # Max tokens for LLM response
+  max_tokens: 16384
+
+  # Temperature
+  temperature: 0.1
+
+context:
+  # Max tokens for the entire context window (gpt-5.2 supports 1M input)
+  max_context_tokens: 128000
+
+  # Trigger compression when context exceeds this ratio
+  compression_threshold: 0.75
+
+  # Max tokens for extracted page content (generous with large context)
+  max_extract_tokens: 8000
+
+cache:
+  # Default TTL for cached summaries (days)
+  default_ttl_days: 30
+
+  # Cache directory (relative to project root)
+  cache_dir: ".cache"
+
+fetcher:
+  # Request timeout in seconds
+  timeout: 30
+
+  # Max page content length (chars) before truncation
+  max_content_length: 100000
+
+  # User agent string
+  user_agent: "WebpageRetrievalAgent/0.1"
